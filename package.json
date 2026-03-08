@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "start": "bun run server.ts",
+    "test-bridge": "bun run test-bridge.ts"
+  },
   "dependencies": {
     "express": "^5.2.1",
     "ws": "^8.19.0",
